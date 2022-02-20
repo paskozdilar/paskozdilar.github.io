@@ -1,0 +1,102 @@
+/* --------------------------------------------------------------------------
+   1. DESIGN VARIABLES (Warm Charcoal Theme)
+   -------------------------------------------------------------------------- */
+:root {
+    --bg-color: #181616;          /* Warm dark charcoal background */
+    --card-bg: #242222;           /* Slightly lighter warm charcoal for content box */
+    --text-primary: #e4e4e7;      /* Primary readable text */
+    --text-muted: #a1a1aa;        /* Muted / secondary text */
+    --accent: #818cf8;            /* Soft indigo accent color for links */
+    --accent-hover: #a5b4fc;      /* Lighter indigo for hover state */
+    --font-family: system-ui, -apple-system, sans-serif;
+}
+
+@view-transition {
+    navigation: auto;
+}
+
+/* --------------------------------------------------------------------------
+   2. GLOBAL BOX-SIZING & BODY STYLES
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 2rem 1rem;           /* Keeps content away from screen edges */
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    line-height: 1.7;             /* Comfortable line height for text */
+}
+
+/* --------------------------------------------------------------------------
+   3. MAIN CONTENT CONTAINER
+   -------------------------------------------------------------------------- */
+main {
+    max-width: 75ch;              /* Optimal reading width (~75 characters) */
+    margin: 0 auto;               /* Centers the box horizontally */
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   4. HEADER & SITE TITLE
+   -------------------------------------------------------------------------- */
+header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: -0.02em;       /* Slightly tighter letter spacing for titles */
+}
+
+/* --------------------------------------------------------------------------
+   5. NAVIGATION BAR
+   -------------------------------------------------------------------------- */
+nav {
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    list-style: none;             /* Removes bullet points */
+    margin: 0;
+    padding: 0;
+    display: flex;                /* Aligns items horizontally in a row */
+    justify-content: center;      /* Centers the navigation items */
+    gap: 0.75rem;                 /* 12px space between nav items */
+}
+
+nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;    /* Smooth hover animation */
+}
+
+/* Hover state and Active page highlight */
+nav a:hover,
+nav a[aria-current="page"] {
+    color: var(--text-primary);
+    background-color: var(--card-bg);
+}
+
+/* --------------------------------------------------------------------------
+   6. ARTICLE LINKS
+   -------------------------------------------------------------------------- */
+main a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+main a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline; */
+}

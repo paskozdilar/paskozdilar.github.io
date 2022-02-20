@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background -->
+  <rect width="100" height="100" rx="18" fill="#111111" />
+
+  <!-- Horizontally Narrowed Initials PZ -->
+  <path d="M 24 75 
+           V 25 
+           H 37 
+           Q 46 25 46 37.5 
+           Q 46 50 37 50 
+           H 24 
+           M 57 25 
+           H 76 
+           L 57 75 
+           H 76" 
+        fill="none" 
+        stroke="#ffffff" 
+        stroke-width="8" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+</svg>
