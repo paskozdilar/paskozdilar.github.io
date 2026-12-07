@@ -9,6 +9,7 @@
     --accent: #818cf8;            /* Soft indigo accent color for links */
     --accent-hover: #a5b4fc;      /* Lighter indigo for hover state */
     --font-family: system-ui, -apple-system, sans-serif;
+    --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
 }
 
 @view-transition {
@@ -98,5 +99,164 @@ main a {
 
 main a:hover {
     color: var(--accent-hover);
-    text-decoration: underline; */
+    text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   7. ARTICLE HEADINGS & PARAGRAPH TYPOGRAPHY
+   -------------------------------------------------------------------------- */
+main h2, 
+main h3 {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+main h2 {
+    font-size: 1.65rem;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    margin-top: 2.25rem;
+    margin-bottom: 0.75rem;
+}
+
+main h3 {
+    font-size: 1.3rem;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+main p {
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    color: var(--text-primary);
+}
+
+/* Prevent first element in content container from pushing down top padding */
+main > *:first-child,
+article > *:first-child {
+    margin-top: 0;
+}
+
+/* Remove bottom margin from last element to align neatly with card bottom */
+main > *:last-child,
+article > *:last-child {
+    margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   8. CODE SNIPPETS & MONOSPACE FORMATTING
+   -------------------------------------------------------------------------- */
+code,
+pre {
+    font-family: var(--font-mono);
+}
+
+/* Inline code snippets */
+code {
+    font-size: 0.875em;
+    background-color: var(--bg-color);
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Multi-line code blocks */
+pre {
+    background-color: var(--bg-color);
+    padding: 1rem 1.25rem;
+    margin: 0 0 1.25rem 0;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    overflow-x: auto;             /* Scroll long lines inside the box */
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+                                                                                 
+/* Reset inline code styles when nested inside <pre> */
+pre code {
+    background: none;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    font-size: inherit;
+    white-space: pre;
+}
+
+/* --------------------------------------------------------------------------
+   9. LISTS, BLOCKQUOTES & IMAGES
+   -------------------------------------------------------------------------- */
+main ul,
+main ol {
+    margin: 0 0 1.25rem 0;
+    padding-left: 1.5rem;
+}
+
+main li {
+    margin-bottom: 0.4rem;
+}
+
+main li:last-child {
+    margin-bottom: 0;
+}
+
+/* Keep nested sub-lists tucked neatly under their parent item */
+main li ul,
+main li ol {
+    margin-top: 0.4rem;
+    margin-bottom: 0;
+}
+
+main li::marker {
+    color: var(--text-muted);
+}
+
+main blockquote {
+    margin: 0 0 1.25rem 0;
+    padding: 0.75rem 1.25rem;
+    border-left: 3px solid var(--accent);
+    background-color: rgba(255, 255, 255, 0.03);
+    border-radius: 0 6px 6px 0;
+    color: var(--text-muted);
+}
+
+/* Let paragraphs inside blockquotes inherit muted color and align neatly */
+main blockquote p {
+    color: inherit;
+}
+
+main blockquote p:last-child {
+    margin-bottom: 0;
+}
+
+main img,
+main svg {
+    display: block;               /* Removes inline baseline descender gap */
+    max-width: 100%;              /* Prevents wide media from breaking the card */
+    height: auto;                 /* Preserves aspect ratio */
+    margin: 0 auto 1.25rem auto;
+    border-radius: 6px;
+}
+
+main figure {
+    margin: 0 0 1.25rem 0;
+}
+
+main figure img,
+main figure svg {
+    margin-bottom: 0.5rem;
+}
+
+main figcaption {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+/* -------------------------------------
+   10. Random fixes
+   ------------------------------------- */
+html {
+    scrollbar-gutter: stable;
 }
